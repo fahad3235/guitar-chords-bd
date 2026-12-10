@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guitar Chords BD &#x2014; 28 Essential Chords</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-top">
+    <div>
+      <h1>Guitar Chords BD</h1>
+      <p class="tagline" data-i18n="tagline">28 essential chords with diagrams, strumming and practice &#x2014; offline, free, in your pocket.</p>
+    </div>
+    <button type="button" id="langBtn" class="btn lang">&#x9ac;&#x9be;&#x982;&#x9b2;&#x9be;</button>
+  </div>
+  <div class="stats" id="statRow">
+    <span class="stat" id="statChords">28 chords</span>
+    <span class="stat" id="statCats">5 categories</span>
+    <span class="stat" id="statPresets">4 presets</span>
+    <span class="stat" id="statBest">best quiz: 0/10</span>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button type="button" class="tab active" data-tab="chords" data-i18n="chords">Chords</button>
+  <button type="button" class="tab" data-tab="progressions" data-i18n="progressions">Progressions</button>
+  <button type="button" class="tab" data-tab="quiz" data-i18n="quiz">Quiz</button>
+  <button type="button" class="tab" data-tab="data" data-i18n="data">My Data</button>
+</nav>
+
+<main>
+  <!-- Chords -->
+  <section class="panel active" id="panel-chords">
+    <div class="controls">
+      <input type="search" id="chordSearch" data-i18n-ph="searchPh" placeholder="Search chords (e.g. Bm, G7)&#x2026;" aria-label="Search chords">
+      <label class="ctl"><span data-i18n="category">Category</span>
+        <select id="catFilter">
+          <option value="all" data-i18n="all">All categories</option>
+          <option value="major">Major</option>
+          <option value="minor">Minor</option>
+          <option value="seventh">7th</option>
+          <option value="minor7">Minor 7th</option>
+          <option value="colour">Colour</option>
+        </select>
+      </label>
+      <label class="ctl check"><input type="checkbox" id="favOnly"> <span data-i18n="favOnly">Favourites only</span></label>
+      <span class="count" id="chordCount"></span>
+    </div>
+    <div class="chords-layout">
+      <div class="chord-grid" id="chordGrid"></div>
+      <aside class="detail" id="detail">
+        <h2 id="detailName"></h2>
+        <div class="detail-diagram" id="detailDiagram"></div>
+        <p class="muted" id="detailMeta"></p>
+        <p id="detailNotes"></p>
+        <p id="detailFingering"></p>
+        <p id="detailTip"></p>
+        <div class="detail-btns">
+          <button type="button" class="btn primary" id="strumBtn" data-i18n="strum">Strum</button>
+          <button type="button" class="btn" id="favBtn">&#x2606; Favourite</button>
+        </div>
+        <h3 data-i18n="related">Related chords</h3>
+        <div class="chips" id="relatedList"></div>
+      </aside>
+    </div>
+    <p class="muted" data-i18n="tapDetail">Tap a chord to see its diagram, fingering and strum.</p>
+  </section>
+
+  <!-- Progressions -->
+  <section class="panel" id="panel-progressions">
+    <h2 data-i18n="presetTitle">Common progressions</h2>
+    <div class="preset-list" id="presetList"></div>
+    <h2 data-i18n="builderTitle">Build your own</h2>
+    <p class="muted" data-i18n="chooseChord">Tap a chord to add it, then play or save.</p>
+    <div class="builder" id="builderList"></div>
+    <p class="muted"><span id="builderCount">0/8</span></p>
+    <div class="chips" id="addChordRow"></div>
+    <div class="row">
+      <input type="text" id="builderName" maxlength="40" data-i18n-ph="progNamePh" placeholder="Progression name (e.g. My song)&#x2026;" aria-label="Progression name">
+      <button type="button" class="btn primary" id="saveProgBtn" data-i18n="saveProg">Save progression</button>
+      <button type="button" class="btn" id="playProgBtn" data-i18n="playAll">Play progression</button>
+      <button type="button" class="btn" id="clearProgBtn" data-i18n="clearProg">Clear</button>
+    </div>
+    <h2 data-i18n="savedTitle">My saved progressions</h2>
+    <div id="savedList"></div>
+  </section>
+
+  <!-- Quiz -->
+  <section class="panel" id="panel-quiz">
+    <h2 data-i18n="quizTitle">Name that chord</h2>
+    <div id="quizBox"></div>
+    <p id="quizFeedback" class="feedback"></p>
+    <p><span id="quizScore"></span></p>
+    <button type="button" class="btn primary" id="quizNextBtn" style="display:none" data-i18n="quizNext">Next question</button>
+  </section>
+
+  <!-- Data -->
+  <section class="panel" id="panel-data">
+    <h2 data-i18n="data">My Data</h2>
+    <p class="muted" data-i18n="exportNote">Your data never leaves this device except when you export it yourself.</p>
+    <div class="row">
+      <button type="button" class="btn" id="exportBtn" data-i18n="exportBtn">Export my data (JSON)</button>
+      <button type="button" class="btn" id="importBtn" data-i18n="importBtn">Import data (JSON)</button>
+      <input type="file" id="importInput" accept="application/json,.json" hidden>
+    </div>
+    <div class="row">
+      <input type="text" id="eraseInput" maxlength="10" placeholder="Type DELETE to erase" aria-label="Type DELETE to erase">
+      <button type="button" class="btn danger" id="eraseBtn" data-i18n="eraseBtn">Erase all my data</button>
+    </div>
+    <p id="dataMsg" class="feedback"></p>
+    <p class="muted" data-i18n="disclaimer">Ships empty. No accounts, no network, no tracking.</p>
+  </section>
+</main>
+
+<footer>
+  <p data-i18n="footer">Offline personal practice tool. Chord fingerings are the standard open and barre shapes; if a shape feels wrong for your hand, ask a teacher. Factory run #590.</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
