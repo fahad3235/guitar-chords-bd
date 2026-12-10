@@ -1,6 +1,6 @@
 # Guitar Chords BD
 
-An offline, bilingual (English / বাংলা) guitar chord library and practice web app for Bangladeshi learners. Built as MUSE Project Factory run **#590** (12:00 slot, 10 December 2026).
+An offline, bilingual (English / বাংলা) guitar chord library and practice web app for Bangladeshi learners. Built as MUSE Project Factory run **#591** (12:00 slot, 10 December 2026).
 
 ## The problem
 

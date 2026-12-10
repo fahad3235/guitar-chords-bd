@@ -1,4 +1,4 @@
-# TEST_RESULTS.md — Guitar Chords BD (factory run #590, 12:00 slot, 10 Dec 2026)
+# TEST_RESULTS.md — Guitar Chords BD (factory run #591, 12:00 slot, 10 Dec 2026)
 
 ## Commands used
 
@@ -63,7 +63,7 @@ at 1280×900 and 390×844 and read by the builder.
   + notes C–E–G + fingering "x 3 2 0 1 0" + tip; strum click, no error;
   search "bm" → 2 cards (Bm, Bm7); Minor filter → 6 cards; click Bm card →
   detail "B minor", "Barre chord", "Base fret 2"; favourite → Unfavourite;
-  favourites-only → 1 card; related chords shown; footer names run #590.
+  favourites-only → 1 card; related chords shown; footer names run #591.
 - Progressions: 4 preset cards (Pop + Blues); load Pop → builder 4 chords
   (C G Am F); play progression finishes, no error, strum still error-free;
   save "My test song" → 1 saved row; clear empties builder; load saved

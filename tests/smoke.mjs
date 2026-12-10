@@ -157,7 +157,7 @@ try {
   await evalJs('document.getElementById("favOnly").click()');
   await sleep(400);
   check('related chords shown for Bm', (await evalJs('document.querySelectorAll("#relatedList .chip").length')) > 0);
-  check('footer names factory run #590', (await evalJs('document.querySelector("footer").textContent')).includes('#590'));
+  check('footer names factory run #591', (await evalJs('document.querySelector("footer").textContent')).includes('#591'));
 
   // ---- Progressions: presets, builder, play, save ----
   await evalJs('[...document.querySelectorAll(".tab")].find(b=>b.dataset.tab==="progressions").click()');
